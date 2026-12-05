@@ -1,10 +1,15 @@
 {
- "key": "6be38ffe",
+ "key": "c27843ef",
  "stars": 0,
- "contributions": 5,
- "repos": 1,
+ "contributions": 9,
+ "repos": 2,
  "followers": 1,
- "languages": [],
+ "languages": [
+  [
+   "Swift",
+   202582
+  ]
+ ],
  "days": [
   [
    {
@@ -112,18 +117,27 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 4,
     "day": 5,
     "today": true
    }
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 2
  },
  "pins": [],
  "all": [
+  {
+   "name": "Stwdy",
+   "url": "https://github.com/Flow2208/Stwdy",
+   "text": "A minimalist macOS study and focus timer built with SwiftUI.",
+   "fork": false,
+   "stars": 0,
+   "language": "Swift",
+   "topics": []
+  },
   {
    "name": "Flow2208",
    "url": "https://github.com/Flow2208/Flow2208",
