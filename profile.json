@@ -8,43 +8,41 @@
   "iconFill": true,
   "order": [
     "hero",
-    "socials",
     "about",
     "stack",
     "projects",
-    "stats",
-    "streak",
+    "socials",
     "wave",
-    "buttons"
+    "buttons",
+    "stats",
+    "streak"
   ],
-  "hidden": [],
+  "hidden": [
+    "stats",
+    "streak"
+  ],
   "hero": {
     "greeting": "Hi, I'm",
     "name": "Quasar",
-    "subtitle": "I do VFX, Edit, Videography and Composing",
+    "subtitle": "I create stuffs",
     "typing": false,
-    "avatarShape": "soft",
-    "chips": [
-      {
-        "icon": "location_on",
-        "label": "Earth"
-      }
-    ]
+    "avatarShape": "pill",
+    "chips": []
   },
   "about": {
     "title": "About me",
     "items": [
       {
-        "icon": "person",
-        "label": "VFX and Filmmaking"
+        "icon": "favorite",
+        "label": "3D artist and VFX"
       },
       {
-        "icon": "code",
-        "label": "I sometimes automated things"
+        "icon": "person",
+        "label": "Developer and designer"
       },
       {
         "icon": "palette",
-        "label": "Filmmaking"
+        "label": "Into Material Design"
       }
     ]
   },
@@ -57,6 +55,10 @@
           {
             "icon": "brand:python",
             "label": "Python"
+          },
+          {
+            "icon": "brand:swift",
+            "label": "Swift"
           }
         ]
       },
@@ -64,20 +66,12 @@
         "title": "Tools",
         "items": [
           {
-            "icon": "brand:figma",
-            "label": "Figma"
+            "icon": "brand:xcode",
+            "label": "Xcode"
           },
           {
             "icon": "brand:blender",
             "label": "Blender"
-          },
-          {
-            "icon": "brand:cinema4d",
-            "label": "Cinema 4D"
-          },
-          {
-            "icon": "brand:pycharm",
-            "label": "PyCharm"
           }
         ]
       }
@@ -110,12 +104,8 @@
   "socials": {
     "items": [
       {
-        "icon": "brand:youtube",
-        "url": "https://www.youtube.com/@quasarrr_vfx"
-      },
-      {
-        "icon": "brand:github",
-        "url": "https://www.github.com/Flow2208"
+        "icon": "brand:linktree",
+        "url": "https://linktr.ee/quasarrrr_vfx"
       }
     ],
     "variant": "chip",
@@ -123,14 +113,6 @@
     "card": true
   },
   "buttons": {
-    "items": [
-      {
-        "icon": "language",
-        "label": "Linktree",
-        "url": "https://linktr.ee/quasarrrr_vfx",
-        "style": "filled"
-      }
-    ],
-    "card": false
+    "items": []
   }
 }
